@@ -1,2 +1,2 @@
 # AdventOfCode2026
-The advent of code solutions I made that worked for me.
+The advent of code 2026 solutions I made that worked for me.
