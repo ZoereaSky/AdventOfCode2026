@@ -33,3 +33,4 @@ for l in list(open('input11.txt'))[::-1]:
 
 print('Part 2:',sum(cur[1::2]) - sum(cur[::2]))
 #Credit: google, had to use it to find out what eval was and how to utilize it.
+#Yes there is a giant amount of syntax warnings, yes the answers are still going to be correct, just ignore them.
